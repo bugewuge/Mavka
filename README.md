@@ -9,7 +9,8 @@
 <br>
 
 <!-- Перетягніть скріншот прямо в редактор GitHub — він сам вставить робоче посилання. Замініть ним рядок нижче. -->
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f7cf3619-ca23-4d71-a0fb-9b48c6ffabc0" />
+<img width="1918" height="912" alt="image" src="https://github.com/user-attachments/assets/ae02d901-9833-44b5-b039-e07a8abb2441" />
+
 
 
 </div>
